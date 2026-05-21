@@ -1,4 +1,5 @@
 package edu.upc.eetac.dsa.db.orm.util;
+
 import edu.upc.eetac.dsa.db.orm.util.QueryHelper;
 import edu.upc.eetac.dsa.db.orm.util.ObjectHelper; // Haz lo mismo para el ObjectHelper si lo metiste en la misma carpeta
 import java.util.HashMap;

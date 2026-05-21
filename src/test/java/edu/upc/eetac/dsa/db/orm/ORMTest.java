@@ -9,7 +9,7 @@ public class ORMTest {
     public void registerTest() {
 
         Session session = FactorySession.openSession();
-        User nuevoJugador = new User("hugo ", "1234", "hugo@gmail.com");
+        User nuevoJugador = new User("izan ", "1234", "hugo@gmail.com");
         session.save(nuevoJugador);
 
         ///
