@@ -98,8 +98,6 @@ public class SessionImpl implements Session {
     }
 
     public void update(Object object) {
-
-
             User usuario = (User) object;
 
             String sql = "UPDATE usuario SET name = ?, password = ?, mail = ? WHERE id = ?";
@@ -124,8 +122,6 @@ public class SessionImpl implements Session {
             } catch (SQLException e) {
                 System.out.println("Error al actualizar el usuario: " + e.getMessage());
             }
-
-
     }
 
     public void delete(Object object) {
